@@ -1,0 +1,25 @@
+** Beacon mode 
+Beacon — Never lose your cursor again
+
+[[https://github.com/Malabarba/beacon/raw/master/example-beacon.gif]]
+
+Featuring from rho, whose beacon [[https://github.com/rhoit/dot-emacs#415-highlight-current-line][config]] looks like:
+#+BEGIN_SRC emacs-lisp
+(el-get 'sync 'beacon)
+(require 'beacon)
+(beacon-mode t)
+(setq beacon-blink-delay '0.2)
+(setq beacon-blink-when-focused 't)
+(setq beacon-dont-blink-commands 'nil)
+(setq beacon-push-mark '1)
+#+END_SRC
+just copy paste is enough if you use *el-get*.
+
+& For folks who prefer use-package:
+  #+BEGIN_SRC emacs-lisp
+    (use-package beacon
+      :ensure t
+      :config
+      (beacon-mode 1)
+      )
+  #+END_SRC
