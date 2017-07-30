@@ -1,5 +1,5 @@
 ** Beacon mode 
-Beacon — Never lose your cursor again
+[[https://github.com/Malabarba/beacon][beacon]] — Never lose your cursor again
 
 [[https://github.com/Malabarba/beacon/raw/master/example-beacon.gif]]
 
